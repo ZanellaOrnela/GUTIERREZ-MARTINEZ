@@ -33,8 +33,8 @@ export default function Areas() {
       {/* Imagen lateral - Solo visible en desktop */}
       <div className="hidden xl:block absolute left-0 w-[20%] h-full">
         <img
-          src="/still-life-with-scales-justice.jpg"
-          alt="Balanza de la justicia - Servicios legales especializados DIEGUEZ&COCCIOLONE"
+          src="/martillo-en-la-mesa-en-la-sala-del-tribunal.jpg"
+          alt="Martillo en la mesa del tribunal - Servicios legales especializados Gutiérrez Martínez & Asociados"
           className="w-full h-full object-cover border-r border-black"
           loading="lazy"
           width={300}
@@ -57,8 +57,8 @@ export default function Areas() {
               <div className="mt-6 sm:mt-8 xl:hidden">
                 <div className="max-w-md mx-auto lg:mx-0">
                   <img
-                    src="/still-life-with-scales-justice.jpg"
-                    alt="Balanza de la justicia - Servicios legales especializados DIEGUEZ&COCCIOLONE"
+                    src="/martillo-en-la-mesa-en-la-sala-del-tribunal.jpg"
+                    alt="Martillo en la mesa del tribunal - Servicios legales especializados Gutiérrez Martínez & Asociados"
                     className="w-full h-48 sm:h-64 object-cover rounded-lg border border-black shadow-md"
                     loading="lazy"
                     width={400}

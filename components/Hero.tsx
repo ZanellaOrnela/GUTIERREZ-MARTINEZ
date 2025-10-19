@@ -31,8 +31,8 @@ export default function Hero() {
             <div className="flex items-center justify-center lg:justify-end">
               <div className="w-full max-w-md lg:max-w-lg xl:max-w-xl animate-scale-in animate-delay-300">
                 <img
-                  src="/still-life-with-scales-justice (1).jpg"
-                  alt="Estudio jurídico DIEGUEZ&COCCIOLONE - Balanza de la justicia representando servicios legales especializados"
+                  src="/vista-superior-de-los-elementos-de-orientacion-profesional-para-jueces.jpg"
+                  alt="Estudio jurídico Gutiérrez Martínez & Asociados - Elementos de orientación profesional para jueces"
                   className="w-full h-64 sm:h-80 lg:h-96 xl:h-[28rem] object-cover object-center rounded-lg lg:rounded-none shadow-lg lg:shadow-md border border-black transition-smooth hover:scale-105"
                   loading="lazy"
                   width={400}
