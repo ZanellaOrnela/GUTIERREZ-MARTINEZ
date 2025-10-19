@@ -8,10 +8,13 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
   @apply bg-beige text-primary font-sans antialiased;
+  overflow-x: hidden;
+  max-width: 100vw;
 }
 
 .container-prose {
@@ -40,6 +43,41 @@ body {
 
 .card {
   @apply rounded-xl border border-black/10 bg-white/70 backdrop-blur-sm shadow-sm hover:shadow-md transition;
+}
+
+/* Gradientes animados */
+.gradient-bg {
+  background: linear-gradient(135deg, #DDDAD1 0%, #A4A66A 50%, #A67D65 100%);
+  background-size: 200% 200%;
+  animation: gradientShift 8s ease infinite;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Elementos con gradiente sutil */
+.gradient-accent {
+  background: linear-gradient(45deg, #A4A66A, #A67D65);
+}
+
+/* Prevenir scroll horizontal */
+* {
+  box-sizing: border-box;
+}
+
+.container-prose {
+  @apply max-w-6xl mx-auto px-4;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+/* Asegurar que las imágenes no causen overflow */
+img {
+  max-width: 100%;
+  height: auto;
 }
 
 

@@ -1,12 +1,12 @@
 export default function Contact() {
   return (
     <section id="contacto" className="section relative bg-warmgray/20">
-      {/* Círculo gradiente beige moviéndose */}
-      <div className="absolute top-1/3 left-1/3 w-96 h-96 bg-beige/30 rounded-full blur-3xl pointer-events-none animate-floatAround"></div>
+      {/* Círculo gradiente verde oliva moviéndose */}
+      <div className="absolute top-1/3 left-1/3 w-96 h-96 bg-gradient/30 rounded-full blur-3xl pointer-events-none animate-floatAround"></div>
       <div className="container-prose">
         <div className="mb-8 px-8 text-center">
-          <h2 className="section-title text-primary">Comience Hoy Mismo. Agende su Consulta Confidencial.</h2>
-          <p className="section-subtitle mt-2 text-primary/90">Dar el primer paso es sencillo. Contáctenos para evaluar su caso sin compromiso.</p>
+          <h2 className="section-title text-primary">Dé el Primer Paso Hacia su Tranquilidad. Hablemos Hoy.</h2>
+          <p className="section-subtitle mt-2 text-primary font-semibold">Complete el siguiente formulario o contáctenos por WhatsApp. Analizaremos su caso con absoluta confidencialidad y nos comunicaremos a la brevedad para coordinar una consulta.</p>
         </div>
         <div className="animate-fadeInUp">
           <div className="grid lg:grid-cols-2 gap-6 lg:gap-8">
@@ -14,7 +14,7 @@ export default function Contact() {
             <div className="bg-white/95 backdrop-blur-sm rounded-xl border border-black/20 p-4 sm:p-6 shadow-lg transition-smooth hover:scale-105 animate-slide-in-left">
               <div className="mb-4 sm:mb-6 text-sm sm:text-base font-medium text-primary">Solicitar Evaluación Gratuita de Caso</div>
               <form
-                action="https://formsubmit.co/contacto@dieguezcocciolone.com"
+                action="https://formsubmit.co/consultas@gutierrezmartinezasoc.com"
                 method="POST"
                 className="space-y-4 sm:space-y-6"
                 aria-label="Formulario de consulta legal"
@@ -69,7 +69,7 @@ export default function Contact() {
               <div className="bg-white/95 backdrop-blur-sm rounded-xl border border-black/20 p-4 sm:p-6 shadow-lg transition-smooth hover:scale-105 animate-slide-in-bottom animate-delay-200">
                 <div className="font-semibold text-primary text-sm sm:text-base lg:text-lg">Ubicación y Horario</div>
                 <div className="mt-2 sm:mt-3 text-primary/80 text-xs sm:text-sm lg:text-base">
-                  <div>Dirección del Despacho: Av. Callao 420, Piso 7 B, CABA.</div>
+                  <div>Atención presencial con cita previa.</div>
                   <div className="mt-1">Horario de Atención: Lunes a Viernes, de 9:00 a 18:00 hs.</div>
                 </div>
                 <div className="mt-4 sm:mt-6">
@@ -86,10 +86,10 @@ export default function Contact() {
               <div className="bg-white/95 backdrop-blur-sm rounded-xl border border-black/20 p-4 sm:p-6 shadow-lg transition-smooth hover:scale-105 animate-slide-in-bottom animate-delay-300">
                 <div className="font-semibold text-primary text-sm sm:text-base lg:text-lg">Contacto Alternativo</div>
                 <div className="mt-2 sm:mt-3 text-primary/80 space-y-2 text-xs sm:text-sm lg:text-base">
-                  <div>WhatsApp Directo: 11-5866-3037 (Dra. Cocciolone)</div>
-                  <div>WhatsApp Directo: 11-6568-7592 (Dra. Dieguez)</div>
-                  <div>Teléfono Fijo: (011) 4371-2345</div>
-                  <div>Email: contacto@dieguezcocciolone.com</div>
+                  <div>Email: consultas@gutierrezmartinezasoc.com</div>
+                  <div>WhatsApp: [Añadir número de WhatsApp]</div>
+                  <div>Teléfono: [Añadir Teléfono Fijo si existe]</div>
+                  <div>Dirección: [Dirección Completa, Córdoba]</div>
                 </div>
               </div>
             </div>

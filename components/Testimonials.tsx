@@ -6,48 +6,18 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 const testimonials = [
   {
     quote:
-      'Te conocí en el peor momento de mi vida, entre llorando por mi separación. Y vos me recibiste con un ABRAZO! De ahí tu acompañamiento procesal fue fácil. Tardamos 5 años en resolver la VIOLENCIA, los ALIMENTOS, la partición de los bienes. Estuviste siempre atenta a mis tiempos y las idas y venidas propias de los conflictos que como me dijiste el primer día: se que los problemas de familia también son conflictos emocionales. Fuiste una persona que nunca olvidaré.',
-    author: 'Pilar C. (Pcia de Bs Aires) 2022'
+      'En el momento más difícil de mi vida, la abogada Gutiérrez y su equipo me brindaron no solo una defensa legal impecable, sino también el apoyo y la calma que necesitaba. Su profesionalismo es excepcional.',
+    author: 'C.L., Cliente de Derecho de Familia'
   },
   {
     quote:
-      'Al lado de mi casa construyeron un edificio, te consulté y logré en dos meses que me reparen las paredes dañadas. Gracias.',
-    author: 'G.C. 2024 CABA'
+      'Sufrí un despido injustificado y me sentía perdido. Me explicaron mis derechos con una claridad increíble y lucharon hasta conseguir la indemnización que me correspondía. Totalmente recomendables.',
+    author: 'J.P., Cliente de Derecho Laboral'
   },
   {
     quote:
-      'Te pedí la sucesión de mis viejos y en 5 meses teníamos DECLARATORIA DE HEREDEROS! Genia. Estoy muy satisfecha con tu servicio.',
-    author: 'Mirta (2021 CABA)'
-  },
-  {
-    quote:
-      'Tuve un accidente en BOMBEROS DE POMPEYA! Y en la Super Riesgo de Trabajo no me reconocieron nada. Vos me dijiste que seguiríamos hasta lograrlo. Así que seguí con juicio y lograste una sentencia que me permitió comprar un terreno en Merlo! Gracias a tu predisposición y seguimiento constante.',
-    author: 'Emanuel F. CABA 2023'
-  },
-  {
-    quote:
-      'Tienes en nuestra empresa toda nuestra confianza. Hace 6 años que tenemos un abono y siempre nos cubres en todo. Vamos por más. Éxito.',
-    author: 'Empresa Textil CABA'
-  },
-  {
-    quote:
-      'María Dieguez me sacó de la cárcel, estoy agradecido la excarcelación llegó en 72 hs. No diré quien soy.',
-    author: 'JM'
-  },
-  {
-    quote:
-      'DIEGUEZ logró meter presos a estafadores en la venta múltiple de departamentos en construcción. CARA pero buena.',
-    author: 'CF'
-  },
-  {
-    quote:
-      'DIEGUEZ es la más enérgica en el debate oral, se luce, parece de películas. El alegato de mi juicio por violación. Logró sobreseimiento. Gracias.',
-    author: 'PP'
-  },
-  {
-    quote:
-      'Dieguez me llevó el juicio de despido por discriminación y salió todo bien. Estoy contento, la vuelvo a elegir.',
-    author: 'FS'
+      'El profesionalismo y la seriedad con la que manejaron nuestro caso penal fue fundamental. Nos mantuvieron informados en todo momento y el resultado fue mucho mejor de lo que esperábamos. Eternamente agradecidos.',
+    author: 'Familia R.G., Cliente de Derecho Penal'
   }
 ];
 
@@ -58,12 +28,12 @@ export default function Testimonials() {
 
   return (
     <section id="testimonios" className="section relative">
-      {/* Círculo gradiente rosa moviéndose */}
-      <div className="absolute top-1/4 right-1/4 w-64 sm:w-80 h-64 sm:h-80 bg-pink/70 rounded-full blur-3xl pointer-events-none animate-floatAround"></div>
+      {/* Círculo gradiente verde oliva moviéndose */}
+      <div className="absolute top-1/4 right-1/4 w-64 sm:w-80 h-64 sm:h-80 bg-gradient/70 rounded-full blur-3xl pointer-events-none animate-floatAround"></div>
       <div className="container-prose">
         <div className="mb-8 sm:mb-12 text-center">
-          <h2 className="section-title">La Confianza de Nuestros Clientes Habla por Nosotros</h2>
-          <p className="section-subtitle mt-2">La mejor prueba de nuestra eficacia es la voz de quienes ya confiaron en nosotras.</p>
+          <h2 className="section-title">La Experiencia de Nuestros Clientes es Nuestro Mejor Respaldo.</h2>
+          <p className="section-subtitle mt-2">La mejor prueba de nuestra eficacia es la voz de quienes ya confiaron en nosotros.</p>
         </div>
         <div className="animate-fadeInUp">
           <div className="card p-4 sm:p-6">
@@ -104,10 +74,10 @@ export default function Testimonials() {
             
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 text-center text-xs sm:text-sm text-muted">
               <div className="card p-3 sm:p-4">
-                9 de cada 10 casos logran una resolución favorable para el cliente.
+                Más de 100 familias y personas confían en nuestra gestión legal cada año.
               </div>
               <div className="card p-3 sm:p-4">
-                Más de 500 clientes satisfechos a lo largo de nuestra trayectoria.
+                Estrategias personalizadas para cada caso único.
               </div>
             </div>
           </div>

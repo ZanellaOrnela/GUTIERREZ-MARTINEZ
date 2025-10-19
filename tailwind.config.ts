@@ -9,12 +9,13 @@ const config: Config = {
     extend: {
       colors: {
         // Nueva identidad visual
-        beige: "#F2F2EB",   // Fondo crema suave solicitado
+        beige: "#DDDAD1",   // Fondo claro solicitado
         greengray: "#5A615B", // Un poco más fuerte
         warmgray: "#9E988F",  // Un poco más marcado
-        pink: "#C99AA5",      // Acento más intenso
+        pink: "#A67D65",      // Color de acento solicitado
+        gradient: "#A4A66A",  // Color para gradientes animados
         primary: "#000000",   // Negro para textos/títulos
-        accent: "#C99AA5",    // Rosa empolvado intenso para CTAs
+        accent: "#A67D65",    // Color de acento para CTAs
         muted: "#9E988F",     // Gris cálido para secundarios
         white: "#FFFFFF",
       },

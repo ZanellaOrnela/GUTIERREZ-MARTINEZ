@@ -2,28 +2,28 @@ import Section from './Section';
 
 const areas = [
   {
-    title: 'Derecho Laboral y ART',
-    desc: 'Defensa efectiva del trabajador: despidos, conflictos sindicales, reclamos por accidentes y enfermedades profesionales.'
-  },
-  {
-    title: 'Derecho Civil',
-    desc: 'Daños y perjuicios. Responsabilidad profesional. Contratos. Locación. Mandato. Mutuos con garantías. Testamentos. Usucapión. Prescripción adquisitivas. Acción reivindicación.'
-  },
-  {
-    title: 'Derecho Vincular',
-    desc: 'Unión Convivencial. Divorcio. Regímenes Patrimoniales. Convenios Regulador de las Consecuencias Jurídicas de las Des-uniones. Matrimonio y divorcio Igualitarios. Convenios Prenupciales. Filiación. Adopción. Curatela.'
-  },
-  {
     title: 'Derecho Penal',
-    desc: 'Delitos comunes y económicos – Delitos tributarios. Estafas virtuales. Instrucción. Excarcelaciones. Debate oral. Ejecución de penas.'
+    desc: 'Defendemos sus derechos y su libertad con estrategias procesales rigurosas. Le asistimos en cada etapa del proceso penal, garantizando una representación justa y comprometida para proteger su integridad.'
   },
   {
-    title: 'Defensa de los Derechos del Consumidor',
-    desc: 'Asesoramiento y seguimiento de denuncias de particulares. Daños y perjuicios derivados de la relación de consumo. Reclamos de plan de ahorros para fines determinados.'
+    title: 'Violencia Familiar',
+    desc: 'Actuamos con la urgencia y sensibilidad que estos casos requieren. Gestionamos medidas de protección, exclusión del hogar y todo lo necesario para resguardar su seguridad y la de su familia de forma inmediata.'
   },
   {
-    title: 'Accidentología',
-    desc: 'Reclamos por accidentes. Accidentes de riesgos del trabajo. Recursos Ministerio de Trabajo. S.R.T. Accidente de tránsito. Mediación. Reclamos judiciales. Accidentes domésticos. Cobertura de seguros.'
+    title: 'Derecho Sucesorio',
+    desc: 'Protegemos el patrimonio y la voluntad de sus seres queridos. Le guiamos en procesos de declaratoria de herederos, testamentos y adjudicación de bienes, buscando siempre evitar conflictos y agilizar los trámites.'
+  },
+  {
+    title: 'Derecho de Familia',
+    desc: 'Abordamos divorcios, régimen de comunicación, cuotas alimentarias y responsabilidad parental con un enfoque conciliador pero firme, priorizando siempre el bienestar de los menores y la equidad entre las partes.'
+  },
+  {
+    title: 'Derecho Laboral',
+    desc: 'Defendemos los derechos del trabajador. Desde despidos injustificados hasta reclamos por condiciones laborales, trabajamos para que reciba la indemnización y el trato justo que le corresponde por ley.'
+  },
+  {
+    title: 'Amparos',
+    desc: 'Somos su herramienta más eficaz contra los actos arbitrarios de la autoridad o de particulares que vulneren sus derechos constitucionales. Actuamos con celeridad para restablecer sus garantías fundamentales.'
   }
 ];
 
@@ -49,8 +49,8 @@ export default function Areas() {
           <div className="mb-8 sm:mb-12">
             <div className="container-prose">
               <div className="text-center lg:text-left">
-                <h2 className="section-title">Servicios Legales con Enfoque en Resultados</h2>
-                <p className="section-subtitle mt-2">Nuestra especialización abarca los pilares fundamentales del derecho, garantizando una defensa integral y estratégica para cada situación.</p>
+                <h2 className="section-title">Soluciones Legales Especializadas para Proteger lo que Más le Importa.</h2>
+                <p className="section-subtitle mt-2">Nuestra especialización abarca las áreas más importantes del derecho, garantizando una defensa integral y estratégica para cada situación personal y familiar.</p>
               </div>
               
               {/* Imagen en móvil/tablet */}

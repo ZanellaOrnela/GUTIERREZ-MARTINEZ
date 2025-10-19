@@ -9,19 +9,19 @@ export default function Footer() {
           <div className="sm:col-span-2 lg:col-span-1">
             <div className="flex items-center gap-2 sm:gap-3 font-semibold text-primary">
               <img 
-                src="/ChatGPT Image 5 oct 2025, 10_54_08 p.m..png" 
-                alt="Logo DIEGUEZ&COCCIOLONE" 
+                src="/logo gutierrez.png" 
+                alt="Logo Gutiérrez Martínez & Asociados" 
                 className="h-5 sm:h-6 w-auto"
                 width={24}
                 height={24}
               />
-              <span className="text-sm sm:text-base">DIEGUEZ&COCCIOLONE</span>
+              <span className="text-sm sm:text-base">Gutiérrez Martínez & Asociados</span>
             </div>
             <div className="text-muted mt-2 sm:mt-3 space-y-1 text-xs sm:text-sm">
-              <div>Av. Callao 420, Piso 7 B, CABA</div>
+              <div>[Dirección Completa, Córdoba]</div>
               <div>Horario: Lunes a Viernes, 9:00 a 18:00 hs</div>
-              <div>WhatsApp: 11-5866-3037 (Dra. Cocciolone)</div>
-              <div>WhatsApp: 11-6568-7592 (Dra. Dieguez)</div>
+              <div>Email: consultas@gutierrezmartinezasoc.com</div>
+              <div>WhatsApp: [Añadir número de WhatsApp]</div>
             </div>
           </div>
 
@@ -29,11 +29,12 @@ export default function Footer() {
           <div className="space-y-2 sm:space-y-3">
             <div className="font-semibold text-sm sm:text-base">Servicios</div>
             <nav className="flex flex-col gap-1 sm:gap-2">
-              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho Laboral</a>
-              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho Civil</a>
-              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho de Familia</a>
               <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho Penal</a>
-              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derechos del Consumidor</a>
+              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Violencia Familiar</a>
+              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho Sucesorio</a>
+              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho de Familia</a>
+              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Derecho Laboral</a>
+              <a href="#areas" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Amparos</a>
             </nav>
           </div>
 
@@ -53,7 +54,9 @@ export default function Footer() {
               <div className="mt-2 flex items-center gap-3">
                 <a 
                   aria-label="LinkedIn" 
-                  href="#" 
+                  href="https://www.linkedin.com/in/abogada-luciana-gutierrez-a44706219/?originalSubdomain=ar" 
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="p-2 rounded-full border border-warmgray/30 hover:bg-beige/30 transition-colors"
                 >
                   <Linkedin className="w-4 h-4 sm:w-5 sm:h-5" />
@@ -66,7 +69,7 @@ export default function Footer() {
       
       <div className="border-t border-black/10">
         <div className="container-prose py-4 sm:py-6 text-xs text-muted text-center sm:text-left">
-          © {new Date().getFullYear()} DIEGUEZ&COCCIOLONE. Todos los derechos reservados.
+          © {new Date().getFullYear()} Estudio Jurídico Gutiérrez Martínez & Asociados. Todos los derechos reservados.
         </div>
       </div>
     </footer>

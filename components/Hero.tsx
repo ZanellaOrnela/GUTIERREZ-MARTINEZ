@@ -12,22 +12,17 @@ export default function Hero() {
         <div className="lg:grid lg:grid-cols-2 lg:gap-8 xl:gap-16 lg:items-center">
           {/* Texto - Izquierda en desktop, arriba en móvil */}
           <div className="text-center lg:text-left animate-slide-in-left flex flex-col justify-center">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-semibold tracking-tight leading-tight animate-slide-in-bottom animate-delay-200 mt-8 sm:mt-12 lg:mt-0">
-              Asesoramiento Legal Preventivo
+            <h1 className="text-xl xs:text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-semibold tracking-tight leading-tight animate-slide-in-bottom animate-delay-200 mt-8 sm:mt-12 lg:mt-0 break-words">
+              Defensa Legal Comprometida y Humana: Su Tranquilidad es Nuestra Causa.
             </h1>
-            <p className="mt-2 sm:mt-3 text-lg sm:text-xl lg:text-2xl text-muted animate-slide-in-bottom animate-delay-250 font-medium">
-              Anticiparte a los conflictos es parte de la planificación de la vida.
+            <p className="mt-2 sm:mt-3 text-base sm:text-lg md:text-xl lg:text-2xl text-muted animate-slide-in-bottom animate-delay-250 font-medium break-words">
+              Nuestro trabajo no es solo ejercer el derecho, sino honrarlo: defendemos a las personas, protegemos sus derechos y buscamos justicia con sensibilidad y compromiso.
             </p>
-            <p className="mt-4 sm:mt-6 text-base sm:text-lg text-muted animate-slide-in-bottom animate-delay-300 max-w-2xl mx-auto lg:mx-0">
-              Los conflictos siempre inciden en las emociones. 
-              Nuestros 30 años de experiencia proponen que juntos armemos estrategias basadas en la singularidad del tema y en cada caso buscar justa composición de los intereses de las partes.
-            </p>
-            <div className="mt-6 sm:mt-8 flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start animate-slide-in-bottom animate-delay-400">
+            <div className="mt-6 sm:mt-8 flex justify-center lg:justify-start animate-slide-in-bottom animate-delay-400">
               <a href="#contacto" className="btn-primary transition-smooth hover:scale-105">
                 Consulta Inmediata
                 <ChevronRight className="ml-2 h-4 w-4" />
               </a>
-              <a href="#areas" className="btn-outline transition-smooth hover:scale-105">Ver servicios</a>
             </div>
           </div>
           

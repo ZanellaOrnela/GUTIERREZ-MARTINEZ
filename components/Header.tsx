@@ -17,15 +17,15 @@ export default function Header() {
   return (
     <header className="fixed top-0 inset-x-0 z-50 bg-beige/90 backdrop-blur-md border-b border-black shadow-sm">
       <div className="container-prose flex items-center justify-between py-3 sm:py-4">
-        <a href="#inicio" className="flex items-center gap-2 sm:gap-3 font-semibold tracking-tight text-primary">
+        <a href="#inicio" className="flex items-center gap-1 sm:gap-2 lg:gap-3 font-semibold tracking-tight text-primary min-w-0">
           <img 
-            src="/ChatGPT Image 5 oct 2025, 10_54_08 p.m..png" 
-            alt="Logo DIEGUEZ&COCCIOLONE" 
-            className="h-6 sm:h-8 w-auto"
+            src="/logo gutierrez.png" 
+            alt="Logo Gutiérrez Martínez & Asociados" 
+            className="h-5 sm:h-6 lg:h-8 w-auto flex-shrink-0"
             width={32}
             height={32}
           />
-          <span className="text-sm sm:text-base lg:text-lg">DIEGUEZ&COCCIOLONE</span>
+          <span className="text-xs sm:text-sm lg:text-base xl:text-lg truncate">Gutiérrez Martínez & Asociados</span>
         </a>
 
         <nav className="hidden lg:flex gap-4 xl:gap-6 items-center">
@@ -37,10 +37,10 @@ export default function Header() {
 
         <button 
           aria-label="Abrir menú" 
-          className="lg:hidden p-2 hover:bg-black/5 rounded-md transition-colors" 
+          className="lg:hidden p-1 sm:p-2 hover:bg-black/5 rounded-md transition-colors flex-shrink-0" 
           onClick={() => setOpen(true)}
         >
-          <Menu className="w-5 h-5 sm:w-6 sm:h-6" />
+          <Menu className="w-4 h-4 sm:w-5 sm:h-5" />
         </button>
       </div>
 
