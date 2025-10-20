@@ -2,7 +2,7 @@
 import { MessageCircle } from 'lucide-react';
 
 export default function FloatWhatsApp() {
-  const href = `https://wa.me/5491158663037?text=${encodeURIComponent('Hola, necesito ayuda urgente con un asunto legal.')}`;
+  const href = `https://wa.me/5493518563278?text=${encodeURIComponent('Hola, necesito ayuda urgente con un asunto legal.')}`;
   return (
     <a
       href={href}

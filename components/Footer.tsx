@@ -18,10 +18,10 @@ export default function Footer() {
               <span className="text-sm sm:text-base">Gutiérrez Martínez & Asociados</span>
             </div>
             <div className="text-muted mt-2 sm:mt-3 space-y-1 text-xs sm:text-sm">
-              <div>[Dirección Completa, Córdoba]</div>
+              <div>Humberto Primo 630 Piso 8, Capitalinas, Córdoba</div>
               <div>Horario: Lunes a Viernes, 9:00 a 18:00 hs</div>
               <div>Email: consultas@gutierrezmartinezasoc.com</div>
-              <div>WhatsApp: [Añadir número de WhatsApp]</div>
+              <div>WhatsApp: +54 9 3518 56-3278</div>
             </div>
           </div>
 
@@ -38,17 +38,8 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* Legal y Redes */}
+          {/* Redes */}
           <div className="space-y-4 sm:space-y-6">
-            <div>
-              <div className="font-semibold text-sm sm:text-base">Legal</div>
-              <nav className="flex flex-col gap-1 sm:gap-2 mt-2">
-                <a href="#" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Aviso Legal</a>
-                <a href="#" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Política de Privacidad</a>
-                <a href="#" className="text-muted hover:text-black text-xs sm:text-sm transition-colors">Política de Cookies</a>
-              </nav>
-            </div>
-            
             <div>
               <div className="font-semibold text-sm sm:text-base">Redes</div>
               <div className="mt-2 flex items-center gap-3">

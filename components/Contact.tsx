@@ -45,7 +45,7 @@ export default function Contact() {
                     <label className="block text-xs sm:text-sm mb-1 sm:mb-2 font-medium">WhatsApp</label>
                     <input 
                       name="whatsapp" 
-                      placeholder="11-5866-3037" 
+                      placeholder="+54 9 3518 56-3278" 
                       className="w-full rounded-xl border border-black/20 px-3 sm:px-4 py-2 sm:py-3 text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-accent" 
                     />
                   </div>
@@ -78,7 +78,7 @@ export default function Contact() {
                     className="w-full h-40 sm:h-48 lg:h-56 rounded-xl border"
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    src="https://www.google.com/maps?q=Av.+Callao+420,+CABA&output=embed"
+                    src="https://www.google.com/maps?q=Humberto+Primo+630,+Córdoba,+Argentina&output=embed"
                   />
                 </div>
               </div>
@@ -87,9 +87,9 @@ export default function Contact() {
                 <div className="font-semibold text-primary text-sm sm:text-base lg:text-lg">Contacto Alternativo</div>
                 <div className="mt-2 sm:mt-3 text-primary/80 space-y-2 text-xs sm:text-sm lg:text-base">
                   <div>Email: consultas@gutierrezmartinezasoc.com</div>
-                  <div>WhatsApp: [Añadir número de WhatsApp]</div>
-                  <div>Teléfono: [Añadir Teléfono Fijo si existe]</div>
-                  <div>Dirección: [Dirección Completa, Córdoba]</div>
+                  <div>WhatsApp: +54 9 3518 56-3278</div>
+                  <div>Teléfono: +54 9 3518 56-3278</div>
+                  <div>Dirección: Humberto Primo 630 Piso 8, Capitalinas, Córdoba</div>
                 </div>
               </div>
             </div>

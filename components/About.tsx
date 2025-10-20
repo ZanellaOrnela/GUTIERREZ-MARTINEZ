@@ -19,7 +19,7 @@ export default function About() {
             <strong>Valores Centrales:</strong> Actuamos con Compromiso inquebrantable, Sensibilidad ante su situación, Justicia como meta final e Integridad en cada paso del proceso. Estos pilares guían nuestra relación con usted y su caso.
           </p>
           <p className="text-sm sm:text-base lg:text-lg animate-slide-in-bottom animate-delay-300">
-            <strong>Datos de Autoridad:</strong> Liderados por la Abogada Luciana Gutiérrez, nuestro estudio combina una sólida trayectoria en litigios complejos con una constante actualización académica para garantizar estrategias legales innovadoras y efectivas. Su confianza es nuestro mayor activo.
+            <strong>Liderados por la Abogada Luciana Gutiérrez:</strong> Nuestro estudio combina una sólida trayectoria en litigios complejos con una constante actualización académica para garantizar estrategias legales innovadoras y efectivas. Su confianza es nuestro mayor activo.
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4 text-center">
             <div className="card p-3 sm:p-4 transition-smooth hover:scale-105 animate-scale-in animate-delay-200 flex flex-col justify-center items-center h-20 sm:h-24">
